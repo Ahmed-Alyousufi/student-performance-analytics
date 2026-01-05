@@ -5,6 +5,9 @@ def analyze_student_performance(student_grades):
     subject_count = 0
     
     for subject, score in student_grades.items():
+        for subject, score in student_grades.items():
+    if score < 0 or score > 100:
+        continue 
         total_score += score
         subject_count += 1
         
@@ -30,4 +33,5 @@ def analyze_student_performance(student_grades):
 # Test
 test_data = {"Math": 90, "Physics": 88, "Chemistry": 65, "Biology": 55}
 result = analyze_student_performance(test_data)
+
 print("Result:", result)
