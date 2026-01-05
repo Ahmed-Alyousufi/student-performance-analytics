@@ -8,7 +8,7 @@ def analyze_student_performance(student_grades):
         total_score += score
         subject_count += 1
         
-        if score >= 85:
+        if score >= 80:# Changed threshold from 85 to 80
             strengths.append(subject)
         elif score < 60:
             weaknesses.append(subject)
@@ -30,4 +30,5 @@ def analyze_student_performance(student_grades):
 # Test
 test_data = {"Math": 90, "Physics": 88, "Chemistry": 65, "Biology": 55}
 result = analyze_student_performance(test_data)
+
 print("Result:", result)
